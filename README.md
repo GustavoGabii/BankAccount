@@ -21,4 +21,4 @@ Projeto simples de conta bancária em Java, desenvolvido para praticar conceitos
 
 ## Como executar
 
-- Intelij
+- InteliJ
