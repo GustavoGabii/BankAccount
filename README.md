@@ -22,3 +22,6 @@ Projeto simples de conta bancária em Java, desenvolvido para praticar conceitos
 ## Como executar
 
 - IntelliJ
+
+##Execução na AWS (EC2)
+-Criei uma instância na AWS
